@@ -26,6 +26,8 @@ header>a{font-weight:650}
 nav{display:flex;column-gap:24px}
 nav a:hover{text-decoration:underline}
 .hero{padding-block:clamp(16px,2.4vw,34px) 8px}
+.hero{display:flex;align-items:center;gap:clamp(20px,2.6vw,36px)}
+.me{flex:none;width:clamp(120px,12vw,164px);height:auto;aspect-ratio:1;border-radius:50%}
 .hero p{font-size:19px;margin-top:14px;color:#3c3c3c}
 .stage{padding:0 max(8px,calc((100% - 1440px)/2))}
 #team{width:100%;font:600 15px 'Schibsted Grotesk',Arial,sans-serif}
@@ -78,6 +80,7 @@ footer p{color:#cfcfcf;margin-top:8px}
  .hats{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:680px){
+ .hero{flex-direction:column;align-items:flex-start;gap:14px}.me{width:112px}
  .built{grid-template-columns:minmax(0,1fr)}
  .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hats li{font-size:13px;gap:2px}.hats svg{width:28px}

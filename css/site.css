@@ -29,6 +29,8 @@ nav a:hover{text-decoration:underline}
 .hero{display:flex;align-items:center;gap:clamp(20px,2.6vw,36px)}
 .me{flex:none;width:clamp(120px,12vw,164px);height:auto;aspect-ratio:1;border-radius:50%}
 .hero p{font-size:19px;margin-top:14px;color:#3c3c3c}
+.hero .prev{font-size:17px;margin-top:8px;color:var(--soft)}
+.prev b{color:var(--ink);font-weight:650}
 .stage{padding:0 max(8px,calc((100% - 1440px)/2))}
 #team{width:100%;font:600 15px 'Schibsted Grotesk',Arial,sans-serif}
 .kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
@@ -76,8 +78,6 @@ nav a:hover{text-decoration:underline}
 blockquote p{font-size:clamp(21px,2vw,26px);line-height:1.32;font-weight:550;letter-spacing:-.015em;text-wrap:pretty}
 figcaption{margin-top:14px;color:var(--soft);font-size:16px}
 figcaption b{display:block;color:var(--ink);font-weight:650;font-size:17px}
-.leela{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft)}
-.leela b{color:var(--ink);font-weight:650;margin-right:6px}
 
 /* Contact */
 footer{background:#161616;color:#fff;padding-block:clamp(36px,4vw,56px)}

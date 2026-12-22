@@ -15,15 +15,13 @@
   const cuts = ['M-15-86a15 15 0 0 1 30 0q-6-8-15-8t-15 8Z', 'M-15-84a15 16 0 0 1 30 0v13h-5v-13q-9-1-14-7-3 6-6 7v13h-5Z',
     'M-15-87a15 15 0 0 1 30 0l-4 1q-3-6-9-6-9 0-13 6Z', 'M-14-88a14 13 0 0 1 28 0q-7-5-14-5t-14 5Z'];
 
-  /* One hat and one uniform colour for each department. Hats sit on a head centred at 0,-84. */
+  /* One hat and one uniform colour for each team. Hats sit on a head centred at 0,-84. */
   const DEPTS = [
-    { name: 'Restaurant service', shirt: '#d9957c', hat: '<path d="M-16-87q0-11 9-13 7-2 14 0 9 2 9 13-16-8-32 0Z" fill="#c4583f"/><path d="M4-92q12-1 20 5" fill="none" stroke="#98402c" stroke-width="5" stroke-linecap="round"/>' },
-    { name: 'Front office', shirt: '#9a7f8f', hat: '<path d="M-13-91v-14q13-5 26 0v14q-13-5-26 0Z" fill="#7a4257"/><path d="M-13-94q13-5 26 0" fill="none" stroke="#e9c58a" stroke-width="3"/><circle cy="-108" r="2.6" fill="#e9c58a"/>' },
-    { name: 'Housekeeping', shirt: '#8fb8a8', hat: '<path d="M-15-82l-9-3 3 7-4 6 9-3Z" fill="#3f9080"/><path d="M-16-80q-2-21 16-22 18 1 16 20-7-12-17-12-9 1-15 14Z" fill="#57ab99"/><path d="M-6-97v.1M3-98v.1M10-93v.1M-11-91v.1" stroke="#e2f5f0" stroke-width="3" stroke-linecap="round"/>' },
-    { name: 'Operations', shirt: '#e3c48d', hat: '<path d="M-15-90a15 15 0 0 1 30 0Z" fill="#e5ad48"/><path d="M-4-105q4-2 8 0v14h-8Z" fill="#f8d68c"/><path d="M-18-90h38" stroke="#cf952f" stroke-width="4.5" stroke-linecap="round"/>' },
-    { name: 'Customer support', shirt: '#8ea9bd', hat: '<path d="M-15-88a15 14 0 0 1 30 0Z" fill="#3f6c8f"/><path d="M4-89h17" stroke="#2c4f6b" stroke-width="5" stroke-linecap="round"/><path d="M-15-84v5q0 9 9 10" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/><rect x="-18" y="-89" width="7" height="12" rx="3.5" fill="#161616"/>' }
+    { shirt: '#d9957c', hat: '<path d="M-16-87q0-11 9-13 7-2 14 0 9 2 9 13-16-8-32 0Z" fill="#c4583f"/><path d="M4-92q12-1 20 5" fill="none" stroke="#98402c" stroke-width="5" stroke-linecap="round"/>' },
+    { shirt: '#e3c48d', hat: '<path d="M-15-90a15 15 0 0 1 30 0Z" fill="#e5ad48"/><path d="M-4-105q4-2 8 0v14h-8Z" fill="#f8d68c"/><path d="M-18-90h38" stroke="#cf952f" stroke-width="4.5" stroke-linecap="round"/>' },
+    { shirt: '#8ea9bd', hat: '<path d="M-15-88a15 14 0 0 1 30 0Z" fill="#3f6c8f"/><path d="M4-89h17" stroke="#2c4f6b" stroke-width="5" stroke-linecap="round"/><path d="M-15-84v5q0 9 9 10" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/><rect x="-18" y="-89" width="7" height="12" rx="3.5" fill="#161616"/>' }
   ];
-  const dept = i => (i + Math.floor(i / 5)) % 5;
+  const dept = i => (i + Math.floor(i / 3)) % 3;
 
   const figure = (i, d, skin = SKIN[(i * 3) % 5]) => `<g class="p"><ellipse cy="-1" rx="19" ry="4" fill="${INK}" opacity=".13"/><path class="legs" fill="none" stroke="#47524f" stroke-width="10" stroke-linecap="round"/>
     <path d="M-15-60-19-41" stroke="${d.shirt}" stroke-width="10" stroke-linecap="round"/>
@@ -152,8 +150,6 @@
     marks.forEach((m, i) => { m.style.transform = `scaleX(${clamp((time - T[i]) / ((T[i + 1] || END) - T[i]))})`; });
   }
 
-  /* The key: each hat with its department. */
-  document.getElementById('hats').innerHTML = DEPTS.map(d => `<li><svg viewBox="-26 -128 54 62" width="44" height="50" aria-hidden="true">${d.hat}</svg>${d.name}</li>`).join('');
 
   /* Plays in a loop while on screen. Pause stops it; a stage button jumps to that stage. */
   const marks = [...document.querySelectorAll('#stages i')], btn = document.getElementById('teamPause');

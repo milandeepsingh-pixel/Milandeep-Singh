@@ -31,16 +31,13 @@ nav a:hover{text-decoration:underline}
 .hero p{font-size:19px;margin-top:14px;color:#3c3c3c}
 .stage{padding:0 max(8px,calc((100% - 1440px)/2))}
 #team{width:100%;font:600 15px 'Schibsted Grotesk',Arial,sans-serif}
-.hats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 14px;padding-block:12px}
-.hats li{display:flex;align-items:center;gap:6px;font-size:15px;line-height:1.2}
-.hats svg{flex:none;width:38px;height:42px}
 .kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
 .kinds button{text-align:left;padding:14px 20px 14px 0;position:relative;line-height:1.35}
 .kinds b{display:block;font-weight:650;font-size:18px}
 .kinds span{display:block;color:var(--soft);font-size:16px}
 .kinds i{position:absolute;left:0;top:0;height:4px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:0 0}
 .five{grid-template-columns:repeat(5,minmax(0,1fr))}
-.under{padding-bottom:16px}
+.under{padding-block:20px 16px}
 
 /* Robot, kept small */
 .bot{background:var(--field);color:#fff;padding-block:28px 0;--line:#ffffff33;--soft:#dcdcdc}
@@ -77,13 +74,11 @@ footer p{color:#cfcfcf;margin-top:8px}
  .botgrid,.saidgrid{grid-template-columns:minmax(0,1fr)}
  .botgrid{gap:0}
  #scene{width:min(300px,100%);margin-inline:auto}
- .hats{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media(max-width:680px){
  .hero{flex-direction:column;align-items:flex-start;gap:14px}.me{width:112px}
  .built{grid-template-columns:minmax(0,1fr)}
  .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
- .hats li{font-size:13px;gap:2px}.hats svg{width:28px}
  .five{grid-template-columns:repeat(5,minmax(0,1fr))}
  .five button{padding-right:4px}.five b{font-size:15px}.five span{display:none}
  nav{column-gap:18px}

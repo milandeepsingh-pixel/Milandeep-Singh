@@ -39,6 +39,20 @@ nav a:hover{text-decoration:underline}
 .five{grid-template-columns:repeat(5,minmax(0,1fr))}
 .under{padding-block:20px 16px}
 
+/* What I do in HR, with the workforce plan */
+.hrgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);margin-top:22px;align-items:start}
+.does li{padding-block:16px;border-top:1px solid var(--line)}
+.does p{margin-top:4px;color:var(--soft)}
+.plan{background:var(--tint);padding:clamp(20px,2.4vw,32px)}
+.plan>p{color:var(--soft);font-size:16px;margin-top:4px}
+.plan label{display:flex;justify-content:space-between;gap:12px;margin-top:16px;font-weight:600;font-size:16px}
+.plan output{font-variant-numeric:tabular-nums}
+.plan input{display:block;width:100%;height:32px;margin:0;accent-color:#c8412b;cursor:pointer}
+.sum{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);min-height:150px}
+.sum p:first-child{font-size:20px;font-weight:650}
+.sum b{font-size:52px;line-height:1;letter-spacing:-.03em;color:#c8412b;margin-right:6px;font-variant-numeric:tabular-nums}
+.sum p+p{margin-top:8px}
+
 /* Robot, kept small */
 .bot{background:var(--field);color:#fff;padding-block:28px 0;--line:#ffffff33;--soft:#dcdcdc}
 .botgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px;align-items:end}
@@ -71,7 +85,7 @@ footer p{color:#cfcfcf;margin-top:8px}
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;margin-top:12px;font-size:clamp(20px,2.4vw,28px);font-weight:600}
 
 @media(max-width:860px){
- .botgrid,.saidgrid{grid-template-columns:minmax(0,1fr)}
+ .botgrid,.saidgrid,.hrgrid{grid-template-columns:minmax(0,1fr)}
  .botgrid{gap:0}
  #scene{width:min(300px,100%);margin-inline:auto}
 }
@@ -81,6 +95,6 @@ footer p{color:#cfcfcf;margin-top:8px}
  .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
  .five{grid-template-columns:repeat(5,minmax(0,1fr))}
  .five button{padding-right:4px}.five b{font-size:15px}.five span{display:none}
- nav{column-gap:18px}
+ nav{column-gap:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -17,14 +17,13 @@
 
   /* One hat and one uniform colour for each department. Hats sit on a head centred at 0,-84. */
   const DEPTS = [
-    { name: 'Kitchen', shirt: '#fbfbf9', hat: '<path d="M-13-100q-10-3-7-12 3-8 10-6 3-7 10-7t10 7q7-2 10 6 3 9-7 12Z" fill="#fff" stroke="#bfc4bd" stroke-width="1.5"/><path d="M-14-102h28v13q-14-5-28 0Z" fill="#fff" stroke="#bfc4bd" stroke-width="1.5"/><path d="M-5-105v-7M5-105v-7" stroke="#bfc4bd" stroke-width="1.5" stroke-linecap="round"/>' },
     { name: 'Restaurant service', shirt: '#d9957c', hat: '<path d="M-16-87q0-11 9-13 7-2 14 0 9 2 9 13-16-8-32 0Z" fill="#c4583f"/><path d="M4-92q12-1 20 5" fill="none" stroke="#98402c" stroke-width="5" stroke-linecap="round"/>' },
     { name: 'Front office', shirt: '#9a7f8f', hat: '<path d="M-13-91v-14q13-5 26 0v14q-13-5-26 0Z" fill="#7a4257"/><path d="M-13-94q13-5 26 0" fill="none" stroke="#e9c58a" stroke-width="3"/><circle cy="-108" r="2.6" fill="#e9c58a"/>' },
     { name: 'Housekeeping', shirt: '#8fb8a8', hat: '<path d="M-15-82l-9-3 3 7-4 6 9-3Z" fill="#3f9080"/><path d="M-16-80q-2-21 16-22 18 1 16 20-7-12-17-12-9 1-15 14Z" fill="#57ab99"/><path d="M-6-97v.1M3-98v.1M10-93v.1M-11-91v.1" stroke="#e2f5f0" stroke-width="3" stroke-linecap="round"/>' },
     { name: 'Operations', shirt: '#e3c48d', hat: '<path d="M-15-90a15 15 0 0 1 30 0Z" fill="#e5ad48"/><path d="M-4-105q4-2 8 0v14h-8Z" fill="#f8d68c"/><path d="M-18-90h38" stroke="#cf952f" stroke-width="4.5" stroke-linecap="round"/>' },
     { name: 'Customer support', shirt: '#8ea9bd', hat: '<path d="M-15-88a15 14 0 0 1 30 0Z" fill="#3f6c8f"/><path d="M4-89h17" stroke="#2c4f6b" stroke-width="5" stroke-linecap="round"/><path d="M-15-84v5q0 9 9 10" fill="none" stroke="#161616" stroke-width="2.2" stroke-linecap="round"/><rect x="-18" y="-89" width="7" height="12" rx="3.5" fill="#161616"/>' }
   ];
-  const dept = i => (i + Math.floor(i / 6)) % 6;
+  const dept = i => (i + Math.floor(i / 5)) % 5;
 
   const figure = (i, d, skin = SKIN[(i * 3) % 5]) => `<g class="p"><ellipse cy="-1" rx="19" ry="4" fill="${INK}" opacity=".13"/><path class="legs" fill="none" stroke="#47524f" stroke-width="10" stroke-linecap="round"/>
     <path d="M-15-60-19-41" stroke="${d.shirt}" stroke-width="10" stroke-linecap="round"/>

@@ -1,0 +1,88 @@
+/* Colours: one tint, one deep colour, one accent. One look in light and dark mode. */
+:root{color-scheme:light;--bg:#fff;--ink:#161616;--soft:#5c5c5c;--line:#16161622;--field:#1b1b1b;--coral:#ee7a5f;--tint:#f2f2f0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 'Schibsted Grotesk','Helvetica Neue',Arial,sans-serif;overflow-x:clip}
+.band{padding-inline:max(20px,calc((100% - 1200px)/2))}
+h1,h2,h3,p,ul,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+h1{font-size:clamp(32px,3.9vw,50px);line-height:1.06;font-weight:650;letter-spacing:-.03em;text-wrap:balance;max-width:17em}
+h2{font-size:clamp(27px,3vw,38px);line-height:1.1;font-weight:650;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:650}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+svg{display:block;max-width:100%}
+.link{min-height:44px;font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link:hover,a:hover{text-decoration-thickness:2px}
+section{padding-block:clamp(40px,4.5vw,64px)}
+.lead{margin-top:12px;max-width:36em;color:var(--soft);font-size:18px;text-wrap:pretty}
+
+/* Milan and the team */
+.top{background:var(--tint);overflow:clip}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:28px;padding-block:12px}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+header>a{font-weight:650}
+nav{display:flex;column-gap:24px}
+nav a:hover{text-decoration:underline}
+.hero{padding-block:clamp(16px,2.4vw,34px) 8px}
+.hero p{font-size:19px;margin-top:14px;color:#3c3c3c}
+.stage{padding:0 max(8px,calc((100% - 1440px)/2))}
+#team{width:100%;font:600 15px 'Schibsted Grotesk',Arial,sans-serif}
+.hats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 14px;padding-block:12px}
+.hats li{display:flex;align-items:center;gap:6px;font-size:15px;line-height:1.2}
+.hats svg{flex:none;width:38px;height:42px}
+.kinds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.kinds button{text-align:left;padding:14px 20px 14px 0;position:relative;line-height:1.35}
+.kinds b{display:block;font-weight:650;font-size:18px}
+.kinds span{display:block;color:var(--soft);font-size:16px}
+.kinds i{position:absolute;left:0;top:0;height:4px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:0 0}
+.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.under{padding-bottom:16px}
+
+/* Robot, kept small */
+.bot{background:var(--field);color:#fff;padding-block:28px 0;--line:#ffffff33;--soft:#dcdcdc}
+.botgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px;align-items:end}
+.botgrid>div{padding-bottom:16px}
+.bot h2{font-size:clamp(24px,2.4vw,30px)}
+.bot .kinds{margin-top:18px}
+.bot .kinds button{align-self:start}
+.bot .kinds b{font-size:17px}.bot .kinds span{font-size:15px}
+.run{margin-top:14px;font-size:16px}
+#scene{width:100%;height:auto}
+
+/* Built */
+.built{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,2.6vw,36px);margin-top:24px}
+.built svg,.built img{display:block;width:100%;height:auto;aspect-ratio:400/228;object-fit:cover}
+.built h3{margin-top:14px}
+.built p{margin-top:4px;color:var(--soft);font-size:16px}
+
+/* Testimonials */
+.said{background:var(--tint)}
+.saidgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);margin-top:22px}
+blockquote p{font-size:clamp(21px,2vw,26px);line-height:1.32;font-weight:550;letter-spacing:-.015em;text-wrap:pretty}
+figcaption{margin-top:14px;color:var(--soft);font-size:16px}
+figcaption b{display:block;color:var(--ink);font-weight:650;font-size:17px}
+.leela{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft)}
+.leela b{color:var(--ink);font-weight:650;margin-right:6px}
+
+/* Contact */
+footer{background:#161616;color:#fff;padding-block:clamp(36px,4vw,56px)}
+footer p{color:#cfcfcf;margin-top:8px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;margin-top:12px;font-size:clamp(20px,2.4vw,28px);font-weight:600}
+
+@media(max-width:860px){
+ .botgrid,.saidgrid{grid-template-columns:minmax(0,1fr)}
+ .botgrid{gap:0}
+ #scene{width:min(300px,100%);margin-inline:auto}
+ .hats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .built{grid-template-columns:minmax(0,1fr)}
+ .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hats li{font-size:13px;gap:2px}.hats svg{width:28px}
+ .five{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .five button{padding-right:4px}.five b{font-size:15px}.five span{display:none}
+ nav{column-gap:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
